@@ -1,0 +1,16 @@
+[project]
+name = "airflow-lab3"
+version = "0.1.0"
+description = "Airflow lab for model training and email notifications"
+requires-python = ">=3.10"
+dependencies = [
+  "apache-airflow",
+  "apache-airflow-providers-fab==2.2.0",
+  "numpy",
+  "pandas",
+  "scikit-learn",
+  "scipy",
+]
+
+[tool.uv]
+package = false
